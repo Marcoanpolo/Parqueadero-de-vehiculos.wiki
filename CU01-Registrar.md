@@ -12,4 +12,4 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupparqueadero](https://user-images.githubusercontent.com/100535295/160300957-9d3caad7-84d8-43a9-bbe2-c42a235772b0.jpg)|
+| Mockup| ![mockupparqueadero](https://drive.google.com/file/d/1ixJHPyMLJM54eiEFH_m7tqFf_OoZ1TgA/view?usp=sharing)|
