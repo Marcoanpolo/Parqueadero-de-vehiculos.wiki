@@ -5,11 +5,11 @@
 | -----| ---- |
 | Autor | MarcoanPolo - 17/03/2022 |
 | Nombre | Registrar salida y entrada de un  parqueadero|
-| Descripción | Crear una cita con los datos de nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita (Odontología, Medicina general y Medicina Pediátrica. ) |
-| Datos entrada| nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita |
+| Descripción | Llevar el registro de la salida y entrada de un parqueadero, tomando la placa, la hora de ingreso y salida y la identificación del conductor, para sacar el vehculo se requerira la placa del vehiculo. ) |
+| Datos entrada| identificación del conductor, placa, hora de entrada y hora de salida |
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|
+| Mockup| ![mockupparqueadero](https://user-images.githubusercontent.com/100535295/160300957-9d3caad7-84d8-43a9-bbe2-c42a235772b0.jpg)|
