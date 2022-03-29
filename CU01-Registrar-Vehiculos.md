@@ -1,4 +1,4 @@
-### Almacenar un destino de viaje
+### Almacenar un vehiculo
 ## Identificación
 
 | Campo| Información|
