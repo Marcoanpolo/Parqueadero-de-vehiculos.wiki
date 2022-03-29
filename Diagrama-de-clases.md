@@ -1,1 +1,1 @@
-| Mockup| ![mockupparqueadero](https://user-images.githubusercontent.com/100535295/160508516-24a1c636-2b48-4e63-87f3-657d14f79552.jpg)
+[mockupparqueadero](https://user-images.githubusercontent.com/100535295/160508516-24a1c636-2b48-4e63-87f3-657d14f79552.jpg)
