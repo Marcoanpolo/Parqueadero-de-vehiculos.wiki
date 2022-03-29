@@ -2,4 +2,4 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-crear-cita) | Registrar salidas y/o entradas a un parqueadero.   | Alta | 
+| [CU01](CU01-registrar-vehiculo) | Registrar salidas y/o entradas a un parqueadero.   | Alta | 
