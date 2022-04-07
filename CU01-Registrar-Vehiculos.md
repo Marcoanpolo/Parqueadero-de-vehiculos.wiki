@@ -13,3 +13,13 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockupparqueadero](https://user-images.githubusercontent.com/101824332/160666532-09d940c5-3848-42dd-ae9a-68fb39cba93c.png)|
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Registrar los datos entrada |  |
+| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar que la placa mayor que 0|
+| | 4. Validar si la placa esta o no guardada|
+| | 5. Generar el mensaje de cupo disponible u ocupado|
