@@ -1,4 +1,4 @@
-### Calcular y mostrar
+## Calcular y mostrar
 ## Identificación
 
 | Campo| Información|
@@ -22,12 +22,18 @@
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | | 4. Calcular el tiempo que estuvo el vehículo|
 | | 4. Hacer la conversión de tiempo a dinero según el precio por hora|
-| | 5. Generar el mensaje con el tiempo|
+| | 5. Generar el mensaje con el tiempo de estadía del carro, el precio a pagar y de que hay un cupo libre |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
+| 3. Los datos no son vacíos | 3.1. No almaceno|
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de generar cupo
+|  | 3.3. Volver a la pantalla de generar cupo|
+| 4. La placa no se encuentra | 4.1. La placa esta mal escrita o no se encuentra  |
+|  | 4.2. Mensaje en pantalla "Por favor digite la placa de nuevo"|
+|  | 4.3. Volver a la pantalla de generar cupo|
+| 5. La fecha y hora de ingreso no coinciden | 5.1. La fecha y hora están mal digitadas o no lo estan|
+|  | 5.2. Mensaje en pantalla "Por favor digite la hora y fecha de nuevo"|
+|  | 5.3. Volver a la pantalla de generar cupo|
