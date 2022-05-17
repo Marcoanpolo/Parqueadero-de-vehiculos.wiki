@@ -10,7 +10,7 @@
 | Datos salida| Cupo lleno |
 | Actor | Usuario |
 | Requerimiento  base  | RQ01|
-| Precondiciones  | N/A|
+| Precondiciones  | N/A|https://github.com/Marcoanpolo/Parqueadero-de-vehiculos/wiki/_new
 | Postcondiciones | N/A |
 | Mockup| ![mockupparqueadero](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1beN5YfNS4Mn0sUUOK1y_uy06EuvuCu7i)|
 
