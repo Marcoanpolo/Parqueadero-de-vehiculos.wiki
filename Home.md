@@ -1,4 +1,6 @@
-Esta aplicación fue construida para registrar la entrada y salidas de 20 vehículos en un parqueadero
+Bienvenido.
+
+Esta aplicación fue construida para registrar la entrada y salidas de 20 vehículos en un parqueadero, y cobrarle dependiendo del tiempo que haya estado el vehículo en el parqueadero.
 
 La aplicación es versión Stand-alone que gestiona un parqueadero
 
