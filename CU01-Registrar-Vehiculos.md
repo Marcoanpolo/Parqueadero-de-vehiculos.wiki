@@ -1,4 +1,4 @@
-### Almacenar un vehiculo
+## Almacenar un vehiculo
 ## Identificación
 
 | Campo| Información|
