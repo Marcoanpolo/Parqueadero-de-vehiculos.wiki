@@ -13,9 +13,6 @@
 | Precondiciones  | N/A|https://github.com/Marcoanpolo/Parqueadero-de-vehiculos/wiki/_new
 | Postcondiciones | N/A |
 | Mockup|![MockupParqueaderos](https://user-images.githubusercontent.com/101824332/168872787-06d0122b-6349-41b9-9122-e96732ab86e9.png)
-)|
-
-|
 
 ## Flujo
 
