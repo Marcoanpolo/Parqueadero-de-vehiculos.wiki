@@ -31,3 +31,6 @@
 | 3. Los datos son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
 |  | 3.3. Volver a la pantalla de generar cupo
+| 4. La placa no es coherente | 4.1. No almaceno|
+|  | 4.2. Mensaje en pantalla "Placa invalida"|
+|  | 4.3. Volver a la pantalla de generar cupo
