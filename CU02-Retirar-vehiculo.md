@@ -4,8 +4,8 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | MarcoanPolo - 17/03/2022 |
-| Nombre | Mostrar el precio a pagar|
-| Descripción | La aplicación al finalizar mostrara el precio a pagar por el uso del parqueadero, dependiendo del tiempo que estuvo el vehículo dentro del parqueadero, para esto usara la hora de ingreso y salida. |
+| Nombre | Retirar vehículo |
+| Descripción | El|
 | Datos entrada| Hora de salida |
 | Datos salida| Tiempo dentro del parqueadero, precio proporcional al tiempo|
 | Actor | Usuario |
