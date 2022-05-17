@@ -5,11 +5,11 @@
 | -----| ---- |
 | Autor | MarcoanPolo - 17/03/2022 |
 | Nombre | Retirar vehículo |
-| Descripción | El|
-| Datos entrada| Hora de salida |
+| Descripción | Solicitara la placa del vehículo que el usuario quiera retirar, validara que esta se encuentre dentro, mostrara el tiempo que lleva según el tiempo de ingreso y de salida, y hará la conversión para mostrar el monto que debe de pagar por el uso del parqueadero|
+| Datos entrada| Hora de salida y placa |
 | Datos salida| Tiempo dentro del parqueadero, precio proporcional al tiempo|
 | Actor | Usuario |
-| Requerimiento  base  | RQ01|
+| Requerimiento  base  | RQ02|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockupparqueadero](|
@@ -22,7 +22,7 @@
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | | 4. Calcular el tiempo que estuvo el vehículo|
 | | 4. Hacer la conversión de tiempo a dinero según el precio por hora|
-| | 5. Generar el mensaje de tiemp|
+| | 5. Generar el mensaje con el tiempo|
 
 ## Excepciones
 
