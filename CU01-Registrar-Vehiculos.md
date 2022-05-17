@@ -4,10 +4,10 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | MarcoanPolo - 17/03/2022 |
-| Nombre | Registrar salida y entrada de un  parqueadero|
-| Descripción | Llevar el registro de la salida y entrada de un parqueadero, tomando la placa, la hora de ingreso y salida y la identificación del conductor, para sacar el vehículo se requerirá la placa del vehículo. |
-| Datos entrada| Identificación del conductor, Placa, Hora de entrada y Hora de salida |
-| Datos salida| Cupo libre y Cupo lleno |
+| Nombre | Registrar la entrada de un vehículo de un parqueadero|
+| Descripción | Llevar el registro de la entrada de un parqueadero, tomando la placa, la fecha y hora de ingreso y la identificación del conductor, será guardado el cupo en el parqueadero (Con un máximo de 20 cupos). |
+| Datos entrada| Identificación del conductor, Placa y Hora de entrada|
+| Datos salida| Cupo lleno |
 | Actor | Usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
