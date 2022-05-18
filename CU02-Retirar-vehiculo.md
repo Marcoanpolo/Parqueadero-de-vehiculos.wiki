@@ -1,7 +1,7 @@
 ## Calcular y mostrar
 ## Identificación
 
-| Campo| Información|
+| Campo | Información |
 | -----| ---- |
 | Autor | MarcoanPolo - 17/03/2022 |
 | Nombre | Retirar vehículo |
@@ -16,7 +16,7 @@
 
 ## Flujo
 
-| Actor | Sistema|
+| Actor | Sistema |
 | -----| ---- |
 | 1. Registrar hora de salida y placa.|  |
 | 2. Hacer click sobre botón "Guardar". | 3. Validar que los datos no estén vacíos.  |
@@ -26,7 +26,7 @@
 
 ## Excepciones
 
-| Paso | Solución|
+| Paso | Solución |
 | -----| ---- |
 | 3. Los datos son vacíos. | 3.1. No almaceno. |
 |  | 3.2. Mensaje en pantalla "Datos vacíos". |
