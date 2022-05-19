@@ -1,4 +1,4 @@
 | Código| Descripción | Usuario | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 |La aplicación se usa para la gestión de un parqueadero, el cual tiene 20 espacios para vehículos. Para registrar la entrada de un vehículo se debe ingresar placa, fecha y hora del ingreso, identificación del conductor; además resta un cupo libre.| El usuario | MarcoanPolo |
-| RQ02 |La aplicación se usa para la gestión de un parqueadero, el cual tiene 20 espacios para vehículos. Para registrar la salida, se debe ingresar la placa y y hora de salida, adicionalmente calculara el precio que deberá pagar en proporción al tiempo que estuvo el carro en el parqueadero, además suma un cupo libre.| El usuario | MarcoanPolo |
+| RQ01 |La función es para registrar la entrada de un vehículo, se debe ingresar placa, fecha y hora del ingreso, identificación del conductor; además resta un cupo libre.| El usuario | MarcoanPolo |
+| RQ02 |La función es para registrar la salida de un vehículo, se debe ingresar la placa y y hora de salida, adicionalmente calculara el precio que deberá pagar en proporción al tiempo que estuvo el carro en el parqueadero, además suma un cupo libre.| El usuario | MarcoanPolo |
