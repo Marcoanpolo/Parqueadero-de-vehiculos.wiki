@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ01 |
 | Precondiciones  | N/A|https://github.com/Marcoanpolo/Parqueadero-de-vehiculos/wiki/_new
 | Postcondiciones | N/A |
-| Mockup|![MockupParqueaderos]![image](https://user-images.githubusercontent.com/101824332/169351779-5cdc1f47-721d-4496-a92a-5824b76e0ebc.png) |
+| Mockup|![image](https://user-images.githubusercontent.com/101824332/169351779-5cdc1f47-721d-4496-a92a-5824b76e0ebc.png) |
 
 ## Flujo
 
