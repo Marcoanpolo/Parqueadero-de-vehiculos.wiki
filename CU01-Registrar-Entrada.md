@@ -22,7 +22,9 @@
 | 2. Hacer click sobre botón "Guardar". | 3. Validar que los datos no estén vacíos. |
 | | 4. Validar que la placa mayor que 0. |
 | | 4. Validar si la placa esta o no guardada. |
-| | 5. Generar el mensaje de cupo disponible u ocupado. |
+| | 5. Validar que la fecha y hora sean coherentes. |
+| | 6. Guardar la fecha, hora y placa en el sistema. |
+| | 7. Generar el mensaje de cupo disponible u ocupado. |
 
 ## Excepciones
 
