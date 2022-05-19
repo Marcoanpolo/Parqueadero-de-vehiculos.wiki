@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ02 |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupparqueadero](|
+| Mockup| ![image](https://user-images.githubusercontent.com/101824332/169351932-cf22f0d7-efb5-4c7b-b24b-e01286dca4f4.png)|
 
 ## Flujo
 
