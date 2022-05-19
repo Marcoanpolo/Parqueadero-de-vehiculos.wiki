@@ -11,5 +11,5 @@ La aplicación es versión Stand-alone que gestiona un parqueadero
 
 #### Proyecto Parqueadero - Java
 * [Listado de Casos de Uso](Casos-de-Uso)
-* [Diseño - Diagrama de clases](Diagrama-clases)
+* [Diagrama de clases](Diagrama-clases)
 * [Requerimientos](Requerimientos)
