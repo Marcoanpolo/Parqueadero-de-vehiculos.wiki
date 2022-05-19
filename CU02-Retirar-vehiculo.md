@@ -22,8 +22,8 @@
 | 2. Hacer click sobre botón "Guardar". | 3. Validar que los datos no estén vacíos.  |
 | | 4. Calcular el tiempo que estuvo el vehículo. |
 | | 4. Hacer la conversión de tiempo a dinero según el precio por hora. |
-| | 5. Generar el mensaje con el tiempo de estadía del carro, el precio a pagar y de que hay un cupo libre. |
-
+| | 5. Generar el mensaje con el tiempo de estadía del carro y el precio a pagar. |
+| | 6. Informar de que hay un cupo libre más. |
 ## Excepciones
 
 | Paso | Solución |
