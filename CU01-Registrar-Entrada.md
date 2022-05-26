@@ -1,6 +1,3 @@
-## Almacenar un vehiculo
-## Identificación
-
 | Campo | Información |
 | -----| ---- |
 | Autor | MarcoanPolo - 17/03/2022 |
